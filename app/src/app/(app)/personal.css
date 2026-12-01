@@ -1,0 +1,76 @@
+/* Shared shell for the app pages (Dashboard, error pages), styled to match the portfolio:
+   pure OLED black and white, thin outlines, a compact top bar with a centered nav. */
+.personal-site {
+    --personal-bg: #000;
+    --personal-surface: #121212;
+    --personal-elevated: #1e1e1e;
+    --personal-text: #fff;
+    --personal-muted: #b0b0b0;
+    --personal-dim: #8f8f8f;
+    --personal-line: #333;
+    --personal-accent: #fff;
+    --personal-on-accent: #000;
+    --personal-accent-surface: #333;
+    --font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+    min-height: 100dvh;
+    background: var(--personal-bg);
+    color: var(--personal-text);
+    font: 15px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    color-scheme: dark;
+}
+
+[data-theme="light"] .personal-site {
+    --personal-bg: #fff;
+    --personal-surface: #f4f4f4;
+    --personal-elevated: #e0e0e0;
+    --personal-text: #000;
+    --personal-muted: #444;
+    --personal-dim: #5f5f5f;
+    --personal-line: #d0d0d0;
+    --personal-accent: #000;
+    --personal-on-accent: #fff;
+    --personal-accent-surface: #e0e0e0;
+    color-scheme: light;
+}
+
+.personal-site :focus-visible { outline: 2px solid var(--personal-accent); outline-offset: 4px; }
+.personal-site button:disabled { opacity: .45; cursor: default; }
+.personal-site button, .personal-site a { touch-action: manipulation; }
+
+/* --- Page body --- */
+.personal-container { width: 100%; max-width: 1200px; margin: auto; padding: 0 24px; }
+
+.personal-eyebrow { font-size: 14px; font-weight: 600; color: var(--personal-muted); }
+
+.personal-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 8px 18px;
+    border: 1px solid var(--personal-line);
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 500;
+    background: var(--personal-surface);
+    color: var(--personal-text);
+    transition: background-color .2s, transform .2s;
+}
+.personal-button:hover:not(:disabled) { background: var(--personal-elevated); transform: translateY(-2px); }
+.personal-button:active:not(:disabled) { transform: scale(.97); }
+.personal-button-primary { background: var(--personal-accent); color: var(--personal-on-accent); border-color: transparent; }
+.personal-button-primary:hover:not(:disabled) { background: var(--personal-accent); filter: brightness(.9); }
+
+.personal-text-link { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--personal-text); min-height: 40px; }
+.personal-text-link:hover { text-decoration: underline; }
+
+@media (max-width: 650px) {
+    .personal-container { padding-inline: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .personal-site *, .personal-site *::before, .personal-site *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+

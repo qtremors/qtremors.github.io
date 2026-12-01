@@ -1,0 +1,199 @@
+/* ==========================================================================
+   1. TOP APP BAR (Sticky Header)
+   ========================================================================== */
+.top-app-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    background-color: var(--md-surface);
+    border-bottom: 1px solid var(--md-outline);
+    transition: transform 0.4s ease-in-out, opacity 0.4s ease-in-out, background-color 0.3s ease, border-color 0.3s ease;
+}
+.top-app-bar.hidden {
+    transform: translateY(-150%);
+    opacity: 0;
+}
+
+.app-bar-actions {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.top-app-bar .logo {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+}
+
+/* Buttons */
+.icon-button,
+.theme-toggle-button {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: none;
+    background-color: transparent;
+    color: var(--md-on-surface-variant);
+    cursor: pointer;
+    transition: background-color 0.2s;
+    padding: 0;
+}
+
+.icon-button img,
+.theme-toggle-button img {
+    width: 25px;
+    height: 25px;
+}
+
+/* ==========================================================================
+   4. DESKTOP & MOBILE NAVIGATION (Responsive Switcher)
+   ========================================================================== */
+
+/* A. Mobile Bottom Bar (Default) */
+.navigation-bar {
+    position: fixed;
+    bottom: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: var(--md-surface-variant);
+    padding: 0.75rem;
+    border-radius: 999px;
+    border: 1px solid var(--md-outline);
+    box-shadow: 0 4px 12px var(--md-shadow-color);
+    transition: transform 0.4s ease-in-out, opacity 0.4s ease-in-out;
+}
+
+.navigation-bar.hidden {
+    transform: translateX(-50%) translateY(200%);
+    opacity: 0;
+}
+
+.navigation-bar .nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: var(--md-on-surface-variant);
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    min-width: 50px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.navigation-bar .nav-item .icon {
+    margin-bottom: 2px;
+    display: flex;
+    align-items: center;
+}
+
+.navigation-bar .nav-item .label {
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.navigation-bar .nav-item.active {
+    color: var(--md-primary);
+}
+
+/* B. Desktop Top Bar (Default Hidden) */
+.desktop-nav {
+    display: none;
+}
+
+.desktop-nav .nav-item {
+    text-decoration: none;
+    color: var(--md-on-surface-variant);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: background-color 0.2s, color 0.2s;
+    position: relative;
+}
+
+.desktop-nav .nav-item:hover {
+    color: var(--md-on-surface);
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+html:not([data-theme='light']) .desktop-nav .nav-item:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.desktop-nav .nav-item.active {
+    color: var(--md-primary);
+}
+
+.desktop-nav .nav-item.active::after {
+    content: '';
+    position: absolute;
+    bottom: 2px;
+    left: 0.5rem;
+    right: 0.5rem;
+    height: 2px;
+    border-radius: 1px;
+    background-color: var(--md-primary);
+}
+
+/* C. Responsive Switching Logic */
+/* We use !important on Display properties to ensure this logic wins regardless of file load order */
+
+@media (max-width: 768px) {
+    .navigation-bar {
+        display: flex !important;
+        bottom: 1rem;
+        padding: 0.5rem;
+    }
+
+    .desktop-nav {
+        display: none !important;
+    }
+}
+
+@media (min-width: 769px) {
+    .navigation-bar {
+        display: none !important;
+    }
+
+    .desktop-nav {
+        display: flex !important;
+        gap: 0.5rem;
+        align-items: center;
+    }
+}
+
+/* D. Very Small Screens (<360px) - Prevent navigation overflow */
+@media (max-width: 359px) {
+    .navigation-bar {
+        gap: 0.25rem;
+        padding: 0.4rem;
+    }
+
+    .navigation-bar .nav-item {
+        padding: 0.25rem 0.5rem;
+        min-width: 40px;
+    }
+
+    .navigation-bar .nav-item .label {
+        font-size: 0.65rem;
+    }
+}

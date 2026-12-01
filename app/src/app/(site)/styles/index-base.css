@@ -1,0 +1,455 @@
+/* ==========================================================================
+   GLOBAL RESET & TYPOGRAPHY
+   ========================================================================== */
+html {
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--md-background);
+    color: var(--md-on-surface);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin: 0;
+    padding-bottom: 90px;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--md-on-surface);
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+section {
+    scroll-margin-top: 80px;
+    padding: 4rem 0;
+    position: relative;
+    /* Context for Fog/Glass effects */
+}
+
+/* ==========================================================================
+   RESPONSIVE CONTAINER & SCALING
+   ========================================================================== */
+.container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    max-width: 1200px;
+}
+
+/* 1440p Screens */
+@media (min-width: 1440px) {
+    .container {
+        max-width: 1200px;
+    }
+}
+
+/* Ultrawide (1920p+) */
+@media (min-width: 1920px) {
+    html {
+        font-size: 18px;
+    }
+
+    /* 12.5% Zoom */
+    .container {
+        max-width: 1800px;
+    }
+
+    h2 {
+        margin-bottom: 4rem;
+    }
+}
+
+/* 4K Screens (2560p+) */
+@media (min-width: 2560px) {
+    html {
+        font-size: 22px;
+    }
+
+    /* 37.5% Zoom */
+    .container {
+        max-width: 2400px;
+    }
+}
+
+/* Desktop Layout Adjustments */
+@media (min-width: 769px) {
+    body {
+        padding-bottom: 0;
+    }
+}
+
+/* ==========================================================================
+   TECH BADGES - Universal Colors
+   ========================================================================== */
+
+/* --- Languages --- */
+.tech-python {
+    background-color: #3776AB;
+    color: #FFFFFF;
+}
+
+.tech-ts {
+    background-color: #3178C6;
+    color: #FFFFFF;
+}
+
+.tech-js {
+    background-color: #F0DB4F;
+    color: #323330;
+}
+
+.tech-html-css-js {
+    background: linear-gradient(135deg, #E44D26 33%, #264DE4 33%, #264DE4 66%, #F0DB4F 66%);
+    color: #FFFFFF;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.tech-html {
+    background-color: #E44D26;
+    color: #111111;
+}
+
+.tech-css {
+    background-color: #264DE4;
+    color: #FFFFFF;
+}
+
+.tech-rust {
+    background-color: #CE422B;
+    color: #FFFFFF;
+}
+
+.tech-sql {
+    background-color: #CF8B17;
+    color: #111111;
+}
+
+.tech-kotlin {
+    background-color: #7F52FF;
+    color: #FFFFFF;
+}
+
+/* --- Frontend Frameworks --- */
+.tech-react {
+    background-color: #61DAFB;
+    color: #20232A;
+}
+
+.tech-nextjs {
+    background-color: #7C3AED;
+    color: #FFFFFF;
+}
+
+.tech-tailwind {
+    background-color: #06B6D4;
+    color: #111111;
+}
+
+.tech-framermotion {
+    background-color: #E10098;
+    color: #FFFFFF;
+}
+
+.tech-tsparticles {
+    background-color: #84CC16;
+    color: #1E1E1E;
+}
+
+.tech-threejs {
+    background-color: #049EF4;
+    color: #000000;
+}
+
+.tech-jetpack-compose {
+    background-color: #4285F4;
+    color: #111111;
+}
+
+.tech-material3 {
+    background-color: #6750A4;
+    color: #FFFFFF;
+}
+
+/* --- Backend Frameworks --- */
+.tech-django {
+    background-color: #1B7A3D;
+    color: #FFFFFF;
+}
+
+.tech-fastapi {
+    background-color: #009688;
+    color: #111111;
+}
+
+.tech-flask {
+    background-color: #78909C;
+    color: #111111;
+}
+
+/* --- Databases --- */
+.tech-sqlite {
+    background-color: #1B9AAA;
+    color: #111111;
+}
+
+.tech-prisma {
+    background-color: #5A67D8;
+    color: #FFFFFF;
+}
+
+/* --- AI/ML & Data --- */
+.tech-tensorflow {
+    background-color: #FF6F00;
+    color: #111111;
+}
+
+.tech-numpy {
+    background-color: #4DABCF;
+    color: #111111;
+}
+
+.tech-pillow {
+    background-color: #F472B6;
+    color: #1E1E1E;
+}
+
+.tech-plotly {
+    background-color: #AB63FA;
+    color: #111111;
+}
+
+/* --- Tools & Platforms --- */
+.tech-git {
+    background-color: #F05033;
+    color: #111111;
+}
+
+.tech-github {
+    background-color: #6E5494;
+    color: #FFFFFF;
+}
+
+.tech-cli {
+    background-color: #374151;
+    color: #00FF00;
+}
+
+.tech-pygame {
+    background-color: #3CBC3C;
+    color: #111111;
+}
+
+.tech-tauri {
+    background-color: #FFC131;
+    color: #181818;
+}
+
+.tech-bootstrap {
+    background-color: #7952B3;
+    color: #FFFFFF;
+}
+
+.tech-playwright {
+    background-color: #2EAD33;
+    color: #111111;
+}
+
+.tech-gemini {
+    background-color: #4285F4;
+    color: #111111;
+}
+
+.tech-htmx {
+    background-color: #E85D75;
+    color: #111111;
+}
+
+.tech-android {
+    background-color: #3DDC84;
+    color: #000000;
+}
+
+.tech-mvvm {
+    background-color: #5d7987;
+    color: #ffffff;
+}
+
+.tech-hilt {
+    background-color: #D81B60;
+    color: #FFFFFF;
+}
+
+.tech-room {
+    background-color: #008577;
+    color: #ffffff;
+}
+
+.tech-media3 {
+    background-color: #FF5722;
+    color: #111111;
+}
+
+.tech-camerax {
+    background-color: #1E88E5;
+    color: #111111;
+}
+
+.tech-workmanager {
+    background-color: #5C6BC0;
+    color: #FFFFFF;
+}
+
+.tech-okhttp {
+    background-color: #3B8F3B;
+    color: #111111;
+}
+
+.tech-filament {
+    background-color: #E65100;
+    color: #111111;
+}
+
+.tech-gpui {
+    background-color: #0751CF;
+    color: #FFFFFF;
+}
+
+.tech-codemirror {
+    background-color: #D30707;
+    color: #FFFFFF;
+}
+
+.tech-vite {
+    background-color: #646CFF;
+    color: #111111;
+}
+
+.tech-websockets {
+    background-color: #4A4A4A;
+    color: #FFFFFF;
+}
+
+.tech-alpinejs {
+    background-color: #77C1D2;
+    color: #111111;
+}
+
+.tech-postgresql {
+    background-color: #336791;
+    color: #FFFFFF;
+}
+
+.tech-drizzle {
+    background-color: #C5F74F;
+    color: #111111;
+}
+
+.tech-nodejs {
+    background-color: #5FA04E;
+    color: #111111;
+}
+
+/* ==========================================================================
+   UTILITIES: NO-SCRIPT FALLBACK
+   ========================================================================== */
+.no-js-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    z-index: 99999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.no-js-modal {
+    background: rgba(30, 31, 33, 0.70);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+    color: #e8eaed;
+    padding: 2rem;
+    border-radius: 16px;
+    text-align: center;
+    max-width: 450px;
+    margin: 0 1rem;
+}
+
+.no-js-modal h2 {
+    margin-top: 0;
+    color: #8ab4f8;
+    margin-bottom: 1rem;
+}
+
+.no-js-modal p {
+    color: #9aa0a6;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+
+.no-js-list {
+    text-align: left;
+    color: #9aa0a6;
+    margin: 0 auto 1.5rem auto;
+    width: fit-content;
+    line-height: 1.6;
+}
+
+.no-js-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.no-js-btn {
+    padding: 0.6rem 1.2rem;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 500;
+    cursor: pointer;
+    transition: filter 0.2s;
+}
+
+.btn-yes {
+    background-color: #8ab4f8;
+    color: #202124;
+    border: none;
+}
+
+.btn-no {
+    background-color: transparent;
+    border: 1px solid #5f6368;
+    color: #e8eaed;
+}
+
+.no-js-btn:hover {
+    filter: brightness(1.1);
+}
+
+#no-js-toggle {
+    display: none;
+}
+
+#no-js-toggle:checked+.no-js-overlay {
+    display: none;
+}

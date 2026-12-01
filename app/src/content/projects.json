@@ -1,0 +1,289 @@
+[
+  {
+    "id": "arcile",
+    "title": "Arcile",
+    "category": "android",
+    "image": "assets/arcile-preview.svg",
+    "description": "Beautiful, Fast & Powerful. A Private & Modern Android File Manager.",
+    "badges": [
+      "tech-kotlin",
+      "tech-android",
+      "tech-jetpack-compose",
+      "tech-material3",
+      "tech-hilt",
+      "tech-room",
+      "tech-media3"
+    ],
+    "website": "https://qtremors.github.io/arcile/",
+    "download": "https://github.com/qtremors/arcile/releases/latest",
+    "repo": "https://github.com/qtremors/arcile"
+  },
+  {
+    "id": "material-design",
+    "title": "Material Design",
+    "category": "android",
+    "image": "assets/material-design-preview.svg",
+    "description": "A Material Design 3 Expressive Guide for Agents & Humans.",
+    "badges": [
+      "tech-kotlin",
+      "tech-android",
+      "tech-jetpack-compose",
+      "tech-material3",
+      "tech-html-css-js"
+    ],
+    "website": "https://qtremors.github.io/material-design/",
+    "live": "https://qtremors.github.io/material-design/material-web-legacy/",
+    "download": "https://github.com/qtremors/material-design/releases/latest",
+    "repo": "https://github.com/qtremors/material-design"
+  },
+  {
+    "id": "eonslate",
+    "title": "Eonslate",
+    "category": "android",
+    "image": "assets/eonslate-preview.svg",
+    "description": "A Private, Modern & Offline Slate for Money and Trackers.",
+    "badges": [
+      "tech-kotlin",
+      "tech-android",
+      "tech-jetpack-compose",
+      "tech-material3",
+      "tech-hilt",
+      "tech-room"
+    ],
+    "website": "https://qtremors.github.io/eonslate/",
+    "download": "https://github.com/qtremors/eonslate/releases/latest",
+    "repo": "https://github.com/qtremors/eonslate"
+  },
+  {
+    "id": "osyster",
+    "title": "Osyster",
+    "category": "android",
+    "image": "assets/osyster-preview.svg",
+    "description": "Android Operating System Manager",
+    "badges": [
+      "tech-kotlin",
+      "tech-android",
+      "tech-jetpack-compose",
+      "tech-material3",
+      "tech-hilt",
+      "tech-room",
+      "tech-camerax"
+    ],
+    "website": "https://qtremors.github.io/osyster/",
+    "download": "https://github.com/qtremors/osyster/releases/latest",
+    "repo": "https://github.com/qtremors/osyster"
+  },
+  {
+    "id": "acqua",
+    "title": "Acqua",
+    "category": "android",
+    "image": "assets/acqua-preview.svg",
+    "description": "A private, expressive Android media downloader.",
+    "badges": [
+      "tech-kotlin",
+      "tech-android",
+      "tech-jetpack-compose",
+      "tech-material3",
+      "tech-workmanager",
+      "tech-okhttp"
+    ],
+    "website": "https://qtremors.github.io/acqua/",
+    "download": "https://github.com/qtremors/acqua/releases/latest",
+    "repo": "https://github.com/qtremors/acqua"
+  },
+  {
+    "id": "filion",
+    "title": "Filion",
+    "category": "android",
+    "image": "assets/filion-preview.svg",
+    "description": "A private, modern Android 3D model viewer.",
+    "badges": [
+      "tech-kotlin",
+      "tech-android",
+      "tech-jetpack-compose",
+      "tech-material3",
+      "tech-filament"
+    ],
+    "website": "https://qtremors.github.io/filion/",
+    "download": "https://github.com/qtremors/filion/releases/latest",
+    "repo": "https://github.com/qtremors/filion"
+  },
+  {
+    "id": "git-nexus",
+    "title": "GitNexus",
+    "category": "tools",
+    "image": "assets/git-nexus-preview.png",
+    "description": "A native desktop workspace for exploring GitHub, tracking releases, and replaying repository history locally.",
+    "badges": [
+      "tech-rust",
+      "tech-gpui",
+      "tech-sqlite"
+    ],
+    "website": "https://qtremors.github.io/git-nexus/",
+    "demo": "https://qtremors.github.io/scrap/demo/git-nexus/",
+    "repo": "https://github.com/qtremors/git-nexus"
+  },
+  {
+    "id": "gtrmrs",
+    "title": "GTRMRS",
+    "category": "tools",
+    "image": "assets/gtrmrs-preview.svg",
+    "description": "A unified suite of dependency-free, Git-aware CLI tools for developers.",
+    "badges": [
+      "tech-python",
+      "tech-cli",
+      "tech-git"
+    ],
+    "website": "https://qtremors.github.io/gtrmrs/",
+    "repo": "https://github.com/qtremors/gtrmrs"
+  },
+  {
+    "id": "diffs",
+    "title": "Diffs",
+    "category": "tools",
+    "status": "beta",
+    "image": "assets/diffs-preview.svg",
+    "description": "Compare text, files, and folders privately in your browser.",
+    "badges": [
+      "tech-nextjs",
+      "tech-react",
+      "tech-ts",
+      "tech-tailwind",
+      "tech-codemirror"
+    ],
+    "live": "https://diffs.vercel.app",
+    "repo": "https://github.com/qtremors/diffs"
+  },
+  {
+    "id": "localghost",
+    "title": "LocalGhost",
+    "category": "tools",
+    "status": "beta",
+    "image": "assets/localghost-preview.svg",
+    "description": "A toolkit for scanning local web apps and capturing web pages.",
+    "badges": [
+      "tech-python",
+      "tech-fastapi",
+      "tech-playwright",
+      "tech-sqlite",
+      "tech-html-css-js"
+    ],
+    "repo": "https://github.com/qtremors/localghost"
+  },
+  {
+    "id": "cosmos",
+    "title": "Cosmos",
+    "category": "apps",
+    "image": "assets/cosmos-preview.png",
+    "description": "A 3D simulator for exploring the cosmos in your browser.",
+    "badges": [
+      "tech-react",
+      "tech-ts",
+      "tech-threejs",
+      "tech-vite"
+    ],
+    "live": "https://cosmox.vercel.app",
+    "repo": "https://github.com/qtremors/cosmos"
+  },
+  {
+    "id": "arcade-nexus",
+    "title": "Arcade Nexus",
+    "category": "apps",
+    "status": "beta",
+    "image": "assets/arcade-nexus-preview.png",
+    "description": "A collection of arcade games that runs locally in your browser.",
+    "badges": [
+      "tech-react",
+      "tech-ts",
+      "tech-threejs",
+      "tech-framermotion",
+      "tech-tailwind",
+      "tech-python",
+      "tech-fastapi",
+      "tech-sqlite"
+    ],
+    "website": "https://qtremors.github.io/arcade-nexus/",
+    "repo": "https://github.com/qtremors/arcade-nexus"
+  },
+  {
+    "id": "tremors-music",
+    "title": "Tremors Music",
+    "category": "apps",
+    "status": "beta",
+    "image": "assets/tremors-music-preview.svg",
+    "description": "A private, native local music player for Windows and Linux.",
+    "badges": [
+      "tech-rust",
+      "tech-gpui",
+      "tech-sqlite"
+    ],
+    "website": "https://qtremors.github.io/tremors-music/",
+    "download": "https://github.com/qtremors/tremors-music/releases/latest",
+    "repo": "https://github.com/qtremors/tremors-music"
+  },
+  {
+    "id": "algorithm-visualizer",
+    "title": "Algorithm Visualizer",
+    "category": "apps",
+    "image": "assets/algorithm-preview.svg",
+    "description": "Explore sorting and pathfinding algorithms step by step.",
+    "badges": [
+      "tech-react",
+      "tech-ts",
+      "tech-tailwind",
+      "tech-python",
+      "tech-fastapi",
+      "tech-websockets"
+    ],
+    "live": "https://algoviz-qt.vercel.app",
+    "repo": "https://github.com/qtremors/algorithm-visualizer"
+  },
+  {
+    "id": "quizzer-ai",
+    "title": "Quizzer AI",
+    "category": "apps",
+    "image": "assets/quizzer-ai-preview.png",
+    "description": "An AI-powered adaptive learning platform that generates unlimited, tailored programming quizzes using Google Gemini. Features a 3-step generative pipeline, context-aware explanations, and a gamified progression system built on a Service-Oriented Django architecture.",
+    "badges": [
+      "tech-python",
+      "tech-django",
+      "tech-gemini",
+      "tech-htmx",
+      "tech-alpinejs",
+      "tech-postgresql"
+    ],
+    "live": "https://quizzer.vercel.app",
+    "repo": "https://github.com/qtremors/quizzer-ai"
+  },
+  {
+    "id": "scrapped-projects",
+    "title": "The Scrapyard",
+    "category": "experiments",
+    "image": "assets/scrapyard-preview.svg",
+    "description": "A digital archive for abandoned and unfinished web projects.",
+    "badges": [
+      "tech-html-css-js",
+      "tech-nodejs"
+    ],
+    "live": "https://qtremors.github.io/scrap/",
+    "repo": "https://github.com/qtremors/scrap"
+  },
+  {
+    "id": "plant-disease-detector",
+    "title": "Plant Disease Detector",
+    "category": "experiments",
+    "status": "poc",
+    "image": "assets/plant-disease-detector-preview.jpg",
+    "description": "A Django web application that uses TensorFlow and a fine-tuned MobileNetV2 model to classify apple leaf diseases from uploaded images. Renders prediction confidence via Plotly.js charts and persists scan history in SQLite.",
+    "badges": [
+      "tech-python",
+      "tech-django",
+      "tech-tensorflow",
+      "tech-numpy",
+      "tech-plotly",
+      "tech-pillow",
+      "tech-sqlite"
+    ],
+    "repo": "https://github.com/qtremors/plant-disease-detector"
+  }
+]

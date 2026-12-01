@@ -1,0 +1,56 @@
+/* Additions to the original portfolio styles, only for pieces that did not exist before.
+   Built on the original --md-* tokens so they follow the OLED and light themes. */
+
+/* Email card: address hidden until asked for, then Copy and Write Email */
+.contact-card.email { cursor: default; }
+.email-reveal,
+.email-actions button,
+.email-actions a {
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid var(--md-outline);
+    background-color: var(--md-surface-variant);
+    color: var(--md-on-surface);
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.2s, border-color 0.2s;
+}
+.email-reveal:hover,
+.email-actions button:hover,
+.email-actions a:hover { transform: translateY(-2px); border-color: var(--md-primary); }
+.email-reveal { margin-top: 0.25rem; }
+.email-address { overflow-wrap: anywhere; }
+.email-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+
+/* Footer links carried over from the Tremors app */
+.footer-links { display: flex; justify-content: center; gap: 1.25rem; margin-top: 0.5rem; }
+.footer-links a { color: var(--md-on-surface-variant); text-decoration: none; font-size: 0.9rem; }
+.footer-links a:hover { color: var(--md-on-surface); }
+
+/* Owner-only Dashboard icon uses the same circle as the other header icons */
+.app-bar-actions a[title="Dashboard"] { color: var(--md-on-surface-variant); }
+.app-bar-actions a[title="Dashboard"]:hover { color: var(--md-on-surface); }
+
+/* GitHub numbers on project cards: small pills in the same shape and colors as the
+   card's secondary buttons, so they read as part of the card */
+.project-stats { list-style: none; margin: 0 0 1rem; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+.project-stats li {
+    display: inline-flex; align-items: center; gap: 0.35rem;
+    padding: 0.3rem 0.75rem; border-radius: 999px;
+    background-color: var(--md-primary-container); color: var(--md-on-primary-container);
+    font-size: 0.8rem; font-weight: 600; font-variant-numeric: tabular-nums;
+}
+.project-stats svg { flex-shrink: 0; opacity: 0.85; }
+
+/* Slim scrollbars (page, tables, charts), as the Tremors app had */
+:root { --scrollbar-thumb: #3a3a3a; }
+[data-theme="light"] { --scrollbar-thumb: #c4c4c4; } /* the light outline is pure black */
+* { scrollbar-width: thin; scrollbar-color: var(--scrollbar-thumb) transparent; }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: var(--md-on-surface-variant); }
+::-webkit-scrollbar-button, ::-webkit-scrollbar-corner { display: none; width: 0; height: 0; background: transparent; }

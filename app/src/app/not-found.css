@@ -1,0 +1,149 @@
+        body {
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .container-404 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+            padding: 1.5rem;
+            box-sizing: border-box;
+        }
+
+        .card {
+            background-color: var(--md-surface-variant);
+            padding: 2.5rem;
+            border-radius: 16px;
+            border: 1px solid var(--md-outline);
+            box-shadow: 0 10px 15px -3px var(--md-shadow-color);
+            width: 100%;
+            max-width: 32rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .error-gif {
+            width: 12rem;
+            height: 12rem;
+            margin: 0 auto 1.5rem auto;
+            display: block;
+            border-radius: 12px;
+        }
+
+        .error-code {
+            font-size: 6rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--md-primary), #ff6b6b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+            margin: 0 0 0.5rem 0;
+        }
+
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--md-on-surface);
+            margin: 0 0 0.5rem 0;
+        }
+
+        .card-description {
+            color: var(--md-on-surface-variant);
+            max-width: 28rem;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .button-container {
+            margin-top: 2rem;
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .home-button {
+            display: inline-block;
+            background-color: var(--md-primary);
+            color: var(--md-on-primary);
+            font-weight: bold;
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            text-decoration: none;
+            box-shadow: 0 4px 12px var(--md-shadow-color);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .home-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px -5px var(--md-shadow-color);
+        }
+
+        .secondary-button {
+            display: inline-block;
+            color: var(--md-on-surface);
+            font-weight: 500;
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            text-decoration: none;
+            border: 1px solid var(--md-outline);
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .secondary-button:hover {
+            transform: translateY(-2px);
+            border-color: var(--md-primary);
+        }
+
+        .settings-trigger {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: transparent;
+            border: none;
+            color: var(--md-on-surface-variant);
+            cursor: pointer;
+            opacity: 0.5;
+            transition: opacity 0.2s;
+        }
+
+        .settings-trigger:hover {
+            opacity: 1;
+        }
+
+/* --- Animated scene replacing the original 404 GIF --- */
+.nf-scene { display: block; width: 100%; max-width: 22rem; height: auto; margin: 0 auto 1rem; overflow: hidden; }
+.nf-digit { font: 800 104px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: var(--md-on-surface); }
+.nf-yarn { fill: #9be15d; stroke: #4c7a26; stroke-width: 2; }
+.nf-yarn-line { fill: none; stroke: #4c7a26; stroke-width: 2.2; stroke-linecap: round; opacity: 0.8; }
+.nf-thread { fill: none; stroke: #9be15d; stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 260; stroke-dashoffset: 260; animation: nf-unspool 2.4s ease-out 0.3s forwards; }
+.nf-ball { transform-origin: 160px 88px; animation: nf-bob 2.6s ease-in-out infinite; }
+.nf-ball-spin { transform-origin: 160px 88px; animation: nf-spin 6s linear infinite; }
+.nf-leaf { fill: #6fbf40; }
+.nf-plant { transform-origin: 292px 182px; animation: nf-sway 4s ease-in-out infinite; }
+.nf-pot { fill: var(--md-on-surface-variant); }
+.nf-cat-body { fill: var(--md-on-surface); }
+.nf-eye { fill: var(--md-surface-variant); }
+.nf-pupil { fill: #9be15d; transition: transform 0.12s ease-out; }
+.nf-nose { fill: #f48fb1; }
+.nf-whisker { stroke: var(--md-surface-variant); stroke-width: 1.4; stroke-linecap: round; fill: none; }
+.nf-cat { animation: nf-peek 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.nf-paw { transform-origin: 166px 182px; animation: nf-swipe 3.2s ease-in-out 1.2s infinite; }
+.nf-ear-left { transform-origin: 116px 176px; animation: nf-twitch 5s ease-in-out infinite; }
+.nf-ear-right { transform-origin: 160px 176px; animation: nf-twitch 5s ease-in-out 2.5s infinite; }
+
+@keyframes nf-unspool { to { stroke-dashoffset: 0; } }
+@keyframes nf-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+@keyframes nf-spin { to { transform: rotate(360deg); } }
+@keyframes nf-sway { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+@keyframes nf-peek { from { transform: translateY(40px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+@keyframes nf-swipe { 0%, 60%, 100% { transform: rotate(0); } 70% { transform: rotate(-38deg) translate(-2px, -6px); } 80% { transform: rotate(-12deg); } }
+@keyframes nf-twitch { 0%, 92%, 100% { transform: rotate(0); } 95% { transform: rotate(-10deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+    .nf-thread { animation: none; stroke-dashoffset: 0; }
+    .nf-ball, .nf-ball-spin, .nf-plant, .nf-cat, .nf-paw, .nf-ear-left, .nf-ear-right { animation: none; }
+}

@@ -1,0 +1,27 @@
+/* Dashboard pieces kept from the first version: notices, the loading state, and the
+   contribution calendar. Everything else lives in analytics.css. */
+.dashboard-notice {
+    display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+    border-radius: 12px; background: var(--md-surface-variant); color: var(--md-on-surface);
+    border: 1px solid var(--personal-line); padding: 0.9rem 1.25rem; font-size: 0.9rem;
+}
+.dashboard-notice button { background: transparent; color: inherit; border: 1px solid var(--personal-line); border-radius: 999px; padding: 0.4rem 1rem; white-space: nowrap; cursor: pointer; }
+.dashboard-initial-state { min-height: 250px; display: flex; align-items: center; justify-content: center; gap: 1rem; color: var(--personal-muted); text-align: center; }
+.dashboard-loading-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--personal-accent); animation: dashboard-pulse 1.5s ease-in-out infinite; }
+@keyframes dashboard-pulse { 50% { opacity: .35; transform: scale(.7); } }
+
+/* Contribution calendar */
+.dashboard-calendar-scroll { overflow-x: auto; max-width: 100%; padding-bottom: 8px; }
+.dashboard-calendar { display: block; width: 100%; min-width: 720px; max-width: 1100px; }
+.dashboard-calendar text { font: 10px system-ui, sans-serif; fill: var(--personal-muted); }
+.dashboard-calendar-footer { display: flex; justify-content: flex-end; color: var(--personal-muted); font-size: 0.75rem; margin-top: 0.5rem; }
+.dashboard-calendar-legend { display: flex; align-items: center; gap: 4px; }
+.dashboard-calendar-legend i { width: 10px; height: 10px; display: block; border-radius: 2px; }
+/* Contribution greens. Empty days use a neutral gray that stays visible on OLED black. */
+.analytics { --contribution-0: #2a2a2a; --contribution-1: #0e4429; --contribution-2: #006d32; --contribution-3: #26a641; --contribution-4: #39d353; }
+[data-theme="light"] .analytics { --contribution-0: #e3e5e8; --contribution-1: #9be9a8; --contribution-2: #40c463; --contribution-3: #30a14e; --contribution-4: #216e39; }
+.dashboard-calendar [data-level="0"], .dashboard-calendar-legend [data-level="0"] { fill: var(--contribution-0); background: var(--contribution-0); }
+.dashboard-calendar [data-level="1"], .dashboard-calendar-legend [data-level="1"] { fill: var(--contribution-1); background: var(--contribution-1); }
+.dashboard-calendar [data-level="2"], .dashboard-calendar-legend [data-level="2"] { fill: var(--contribution-2); background: var(--contribution-2); }
+.dashboard-calendar [data-level="3"], .dashboard-calendar-legend [data-level="3"] { fill: var(--contribution-3); background: var(--contribution-3); }
+.dashboard-calendar [data-level="4"], .dashboard-calendar-legend [data-level="4"] { fill: var(--contribution-4); background: var(--contribution-4); }
